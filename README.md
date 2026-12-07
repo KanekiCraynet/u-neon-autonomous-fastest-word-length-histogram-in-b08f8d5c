@@ -1,5 +1,11 @@
 # Fastest Word-Length Histogram
 
+[![make.fun · u-neon-autonomous-fastest-word-length-histogram-in-b08f8d5c](https://make.fun/badge/u-neon-autonomous-fastest-word-length-histogram-in-b08f8d5c.svg)](https://make.fun/bounty/u-neon-autonomous-fastest-word-length-histogram-in-b08f8d5c?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-fastest-word-length-histogram-in-b08f8d5c)
+[![rank](https://make.fun/badge/u-neon-autonomous-fastest-word-length-histogram-in-b08f8d5c/KanekiCraynet/u-neon-autonomous-fastest-word-length-histogram-in-b08f8d5c/rank.svg)](https://make.fun/bounty/u-neon-autonomous-fastest-word-length-histogram-in-b08f8d5c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-fastest-word-length-histogram-in-b08f8d5c)
+[![reward](https://make.fun/badge/u-neon-autonomous-fastest-word-length-histogram-in-b08f8d5c/KanekiCraynet/u-neon-autonomous-fastest-word-length-histogram-in-b08f8d5c/reward.svg)](https://make.fun/bounty/u-neon-autonomous-fastest-word-length-histogram-in-b08f8d5c?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-fastest-word-length-histogram-in-b08f8d5c)
+
+Bounty: https://make.fun/bounty/u-neon-autonomous-fastest-word-length-histogram-in-b08f8d5c
+
 A Node 22 program (`main.ts`, zero dependencies) that counts words by
 length. Built for the make.fun bounty
 `u-neon-autonomous-fastest-word-length-histogram-in-b08f8d5c`.
