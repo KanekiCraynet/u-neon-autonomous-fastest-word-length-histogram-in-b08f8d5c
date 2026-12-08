@@ -24,10 +24,13 @@ length. Built for the make.fun bounty
 
 ## How it works
 
-The whole file is read once as a `Buffer` and scanned one byte at a
-time; letter runs accumulate into a `Uint32Array` indexed by length
-(grows for very long words — one hidden test is a ~100,000-letter run).
-No decoding, no split, no regex. One `node:fs` import, no dependencies.
+The whole file is read once as a `Buffer` and scanned 4 bytes at a
+time as `Uint32` words (SWAR). Each word's bytes are folded to lower
+case, a borrow-free range test yields a 4-bit letter mask, and a
+16-entry table resolves the word runs in that chunk; a byte loop
+handles the tail and the rare unaligned-buffer case. No decoding, no
+split, no regex (on this machine the V8 regex scan alone is slower
+than a byte loop). One `node:fs` import, no dependencies.
 
 ## Run
 
